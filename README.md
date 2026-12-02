@@ -3,6 +3,7 @@
 **21 year old developer**  
 **Discord:** Preston D. #2674 
 **Freelance Scriptor/Developer**
+**Java Script, HTML, C++, CSS, Python.**
 
 ## What I've built
 Standalone FiveM scripts: no QBCore or ESX needed. Each v2 script has the server check what players do, a config file, plain-language docs and tests that run outside the game.
